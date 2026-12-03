@@ -1,5 +1,3 @@
-import Link from "next/link";
-
 const TICKER_ITEMS = Array.from({ length: 8 }, (_, index) => index);
 
 function MarqueeContent({ hidden }: { hidden?: boolean }) {
@@ -14,12 +12,12 @@ function MarqueeContent({ hidden }: { hidden?: boolean }) {
 
 export function WinterSaleTicker() {
   return (
-    <Link href="/mot" className="winter-marquee-banner" aria-label="Winter Sales">
+    <div className="winter-marquee-banner" aria-label="Winter Sales">
       <div className="winter-snow-layer" />
       <div className="winter-marquee-track">
         <MarqueeContent />
         <MarqueeContent hidden />
       </div>
-    </Link>
+    </div>
   );
 }

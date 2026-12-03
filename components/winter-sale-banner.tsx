@@ -73,7 +73,7 @@ export function WinterSaleBanner({ disabled = false }: { disabled?: boolean }) {
         <Link href="/mot" onClick={dismiss} aria-label="Winter Sale offer. Book now.">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/winter-sale-poster.jpg?v=2"
+            src="/winter-sale-poster.jpg?v=3"
             alt="Marieston Service Centre Winter Sale. Free winter check. Book now."
             width={1400}
             height={1045}
