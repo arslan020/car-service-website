@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" fill="none">
+  <circle cx="22" cy="18" r="1.6" fill="#ffffff" opacity="0.9"/>
+  <circle cx="54" cy="36" r="1.3" fill="#ffffff" opacity="0.75"/>
+  <circle cx="78" cy="44" r="1.3" fill="#ffffff" opacity="0.75"/>
+  <circle cx="108" cy="28" r="1.5" fill="#ffffff" opacity="0.85"/>
+  <circle cx="132" cy="16" r="1.7" fill="#ffffff" opacity="0.85"/>
+  <circle cx="168" cy="52" r="1.4" fill="#ffffff" opacity="0.8"/>
+  <circle cx="198" cy="38" r="1.4" fill="#ffffff" opacity="0.8"/>
+  <circle cx="226" cy="64" r="1.2" fill="#ffffff" opacity="0.7"/>
+  <circle cx="12" cy="72" r="1.4" fill="#ffffff" opacity="0.8"/>
+  <circle cx="46" cy="96" r="1.5" fill="#ffffff" opacity="0.8"/>
+  <circle cx="86" cy="108" r="1.2" fill="#ffffff" opacity="0.7"/>
+  <circle cx="124" cy="84" r="1.6" fill="#ffffff" opacity="0.85"/>
+  <circle cx="164" cy="88" r="1.2" fill="#ffffff" opacity="0.7"/>
+  <circle cx="194" cy="118" r="1.5" fill="#ffffff" opacity="0.8"/>
+  <circle cx="214" cy="112" r="1.6" fill="#ffffff" opacity="0.85"/>
+  <circle cx="18" cy="148" r="1.3" fill="#ffffff" opacity="0.75"/>
+  <circle cx="38" cy="176" r="1.5" fill="#ffffff" opacity="0.8"/>
+  <circle cx="72" cy="142" r="1.4" fill="#ffffff" opacity="0.8"/>
+  <circle cx="98" cy="168" r="1.5" fill="#ffffff" opacity="0.8"/>
+  <circle cx="142" cy="154" r="1.3" fill="#ffffff" opacity="0.75"/>
+  <circle cx="176" cy="186" r="1.4" fill="#ffffff" opacity="0.75"/>
+  <circle cx="208" cy="168" r="1.6" fill="#ffffff" opacity="0.85"/>
+  <circle cx="58" cy="214" r="1.6" fill="#ffffff" opacity="0.85"/>
+  <circle cx="118" cy="206" r="1.3" fill="#ffffff" opacity="0.75"/>
+  <circle cx="156" cy="222" r="1.4" fill="#ffffff" opacity="0.8"/>
+  <circle cx="228" cy="208" r="1.2" fill="#ffffff" opacity="0.7"/>
+  <g transform="translate(108 72)" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.7" opacity="0.85" fill="none">
+    <path d="M0-3.2v6.4M-2.77-1.6 2.77 1.6M-2.77 1.6 2.77-1.6"/>
+  </g>
+  <g transform="translate(188 148)" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.6" opacity="0.75" fill="none">
+    <path d="M0-2.4v4.8M-2.08-1.2 2.08 1.2M-2.08 1.2 2.08-1.2"/>
+  </g>
+  <g transform="translate(36 124)" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.6" opacity="0.75" fill="none">
+    <path d="M0-2.4v4.8M-2.08-1.2 2.08 1.2M-2.08 1.2 2.08-1.2"/>
+  </g>
+</svg>

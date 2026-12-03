@@ -69,3 +69,87 @@ canvas {
 .animate-review-swipe {
   animation: review-swipe 0.5s ease-out both;
 }
+
+.winter-marquee-banner {
+  position: relative;
+  display: flex;
+  width: 100%;
+  height: 38px;
+  align-items: center;
+  overflow: hidden;
+  background: #5a9cc8;
+}
+
+.winter-marquee-track {
+  z-index: 2;
+  display: flex;
+  width: max-content;
+  animation: winter-scroll-marquee 44s linear infinite;
+}
+
+.winter-marquee-banner:hover .winter-marquee-track {
+  animation-play-state: paused;
+}
+
+.winter-marquee-content {
+  display: flex;
+  align-items: center;
+}
+
+.winter-marquee-content span {
+  padding: 0 38px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #ffffff;
+  white-space: nowrap;
+  text-shadow: 0 0 8px rgba(173, 224, 255, 0.9);
+}
+
+.winter-snow-layer {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background-image: url("/winter-snow-tile.svg");
+  background-repeat: repeat;
+  background-size: 240px 240px;
+  animation: winter-snow-fall 24s linear infinite;
+}
+
+@keyframes winter-scroll-marquee {
+  from {
+    transform: translate3d(-50%, 0, 0);
+  }
+  to {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes winter-snow-fall {
+  from {
+    background-position: 0 0;
+  }
+  to {
+    background-position: 240px 240px;
+  }
+}
+
+@media (max-width: 768px) {
+  .winter-marquee-banner {
+    height: 32px;
+  }
+
+  .winter-marquee-content span {
+    padding: 0 24px;
+    font-size: 11px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .winter-marquee-track,
+  .winter-snow-layer {
+    animation: none;
+    transform: none;
+  }
+}
